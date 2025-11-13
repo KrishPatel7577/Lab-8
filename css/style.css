@@ -1,0 +1,58 @@
+h1 {
+  color: red;
+}
+
+/* Primary Key Input - Vibrant Green */
+.primary-key-input {
+  background-color: #4caf50 !important;
+  color: white !important;
+  border: 2px solid #45a049 !important;
+  padding: 0.5rem 1rem;
+  font-weight: 500;
+  flex: 0 0 25% !important;
+  min-width: 0;
+}
+
+.primary-key-input::placeholder {
+  color: white !important;
+  opacity: 0.9;
+}
+
+.primary-key-input:focus {
+  background-color: #4caf50 !important;
+  color: white !important;
+  border-color: #45a049 !important;
+  box-shadow: 0 0 0 0.2rem rgba(76, 175, 80, 0.25) !important;
+}
+
+.primary-key-input::-webkit-inner-spin-button,
+.primary-key-input::-webkit-outer-spin-button {
+  filter: invert(1);
+}
+
+/* Delete Button - Vibrant Red */
+.btn-delete {
+  background-color: #f44336 !important;
+  color: white !important;
+  border: none !important;
+  padding: 0.5rem 1rem;
+  font-weight: 500;
+  flex: 1 1 auto !important;
+  white-space: nowrap;
+}
+
+.btn-delete:hover {
+  background-color: #da190b !important;
+  color: white !important;
+}
+
+.btn-delete:focus {
+  background-color: #f44336 !important;
+  color: white !important;
+  box-shadow: none;
+}
+
+.btn-delete:active {
+  background-color: #da190b !important;
+  color: white !important;
+}
